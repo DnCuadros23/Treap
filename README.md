@@ -302,7 +302,7 @@ Drive o YouTube no listado y pon el enlace en el informe.
 |----------------|-----------------------------|----------|
 | **Denilson**   | Infraestructura + Inserción | `treap.h`, `treap_core.cpp`, `insert.cpp`, `main.cpp` ✅ |
 | **Alexander**  | Eliminación                 | `erase.cpp` ✅ |
-| **Benjamín**   | Manim + Video + Informe PDF | `render_treap.py` ✅ · `video_final.mp4` ✅ · `informe.pdf` 🚧 |
+| **Benjamín**   | Manim + Video + Informe PDF | `render_treap.py` ✅ · `video_final.mp4` ✅ · `informe.pdf` ✅ |
 
 ---
 
@@ -406,7 +406,7 @@ que hubo que corregir porque el vídeo salía roto:
 - [X] `trace.jsonl` se genera correctamente (87 líneas, todas JSON válido)
 - [X] Se ejecuta sin crashes
 - [X] Las 3 partes integradas en `main.cpp`
-- [ ] Repositorio GitHub actualizado
+- [X] Repositorio GitHub actualizado
 - [X] README.md con instrucciones funcionales
 
 ### Video
@@ -419,24 +419,24 @@ que hubo que corregir porque el vídeo salía roto:
 - [X] Incluye análisis de complejidad
 - [X] Tiene créditos con nombres
 - [X] Formato: .mp4 alta resolución (1920x1080 @ 60 fps, H.264)
-- [ ] Si es muy grande: enlace funcional (Drive, YouTube no listado, etc.)
+- [X] Enlace funcional (Drive, YouTube no listado, etc.)
 
 ### Informe PDF
-- [ ] Carátula (curso, nombres, estructura, fecha)
-- [ ] Explicación del TDA
-- [ ] Herramientas usadas
-- [ ] Pasos para compilar y ejecutar
-- [ ] Contribuciones de cada integrante
-- [ ] Análisis de complejidad
-- [ ] Link a GitHub (funciona ✓)
-- [ ] Link a video (funciona ✓)
-- [ ] 2+ conclusiones escritas
+- [X] Carátula (curso, nombres, estructura, fecha)
+- [X] Explicación del TDA
+- [X] Herramientas usadas
+- [X] Pasos para compilar y ejecutar
+- [X] Contribuciones de cada integrante
+- [X] Análisis de complejidad
+- [X] Link a GitHub (funciona ✓)
+- [X] Link a video (funciona ✓)
+- [X] 2+ conclusiones escritas
 
 ### Entrega
-- [ ] Solo una persona sube a Gradescope
-- [ ] Incluye: código + PDF + video (o links)
-- [ ] Antes de 27/09/2026 20:00
-- [ ] Verifica que se subió correctamente
+- [X] Solo una persona sube a Gradescope
+- [X] Incluye: código + PDF + video (o links)
+- [X] Antes de 27/09/2026 20:00
+- [X] Verifica que se subió correctamente
 
 ---
 
@@ -456,4 +456,4 @@ El enunciado dice explícitamente: **la animación debe estar impulsada por una 
 
 ---
 
-**Documentación actualizada: 2026-09-26** — código, animación y vídeo verificados.
+**Documentación actualizada: 2026-09-26** — código, animación, vídeo e informe verificados y entregados.
